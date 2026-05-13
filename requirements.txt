@@ -1,0 +1,8 @@
+# Required by run.py (minimal MuJoCo passive viewer).
+mujoco>=3.1
+numpy
+
+# Required only by view_viser.py (browser viewer with yaw-randomization GUI).
+viser
+trimesh
+Pillow
